@@ -1,0 +1,33 @@
+{
+  "name": "okta-b2b-sso-poc",
+  "version": "1.0.0",
+  "description": "Proof-of-concept for multi-tenant B2B Single Sign-On over OIDC. Each tenant brings its own IdP (e.g. Okta); tenant is resolved by email domain and the OIDC Authorization Code + PKCE flow runs against that tenant's IdP behind one shared callback URL.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node scripts/seed.js",
+    "mock-idp": "node scripts/mockIdp.js",
+    "smoke": "node scripts/smoke.js"
+  },
+  "keywords": [
+    "oidc",
+    "sso",
+    "multi-tenant",
+    "b2b",
+    "okta",
+    "pkce"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "connect-mongo": "^5.1.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "mongoose": "^8.4.0",
+    "openid-client": "^5.6.5"
+  },
+  "devDependencies": {
+    "oidc-provider": "^7.14.3"
+  }
+}
